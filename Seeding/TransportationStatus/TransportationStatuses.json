@@ -1,0 +1,22 @@
+[
+  {
+
+    "Name": "Scheduled"
+  },
+  {
+
+    "Name": "In Progress"
+  },
+  {
+
+    "Name": "Delayed"
+  },
+  {
+
+    "Name": "Completed"
+  },
+  {
+
+    "Name": "Cancelled"
+  }
+]
